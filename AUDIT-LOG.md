@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-11-29
+
+**1 blog post added:**
+
+1. `tampa-bay-2027-recession-risk-report-valrico-east-hillsborough-housing-market` - New ~1,800-word recession risk analysis and economic indicators report. Covers: Tampa Bay MSA unemployment at 4.8-4.9% by mid-2026 (up 50 bps from year-end 2025, BLS data); job growth slowing to 0.1% YoY below national pace; Florida foreclosure filings up 33% from H1 2025 (27,494 properties, 1 in 373 housing units); Hillsborough County monthly foreclosure filing counts 250-340 (up 25-63% YoY from Shimberg Center data); FHA delinquency rates 14% above year-ago levels; Florida serious mortgage delinquency at 1.43% Q1 2026 vs 10-12% peak in 2010-2012; Valrico Q4 2026 baseline (33594 median ~$362K-$367K at -5.5% YoY; 33596 ~$448K-$452K at -5.1% YoY; Newsome zone premium $80K-$90K); structural differences from 2008 (homeowner equity $180K-$220K average, tight lending standards, rate-lock effect limiting distressed supply); three 2027 scenarios with Valrico price outcomes (Soft Landing 55%: 33594 $355K-$375K flat; Moderate Recession 30%: 33594 $325K-$345K; Severe Recession 15%: -15% to -25%); homeowner action items (equity review, rate structure, timing strategy); buyer guidance (don't time the bottom, underwrite for current rates, target recession-resistant sub-markets). Featured image: investing-valrico-fl-real-estate.jpg. External links to BLS Tampa Bay data, Shimberg Center foreclosure data, Florida Realtors research. Internal links to November 2026 closed sales, Q4 foreclosure update, Hillsborough year-end, 2027 outlook. 5 FAQs. Pillar: market. CTA: market-report. Publish date: 2026-11-28T10:00. **Seed route at /api/seed-nov29-recession-risk-report - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-11-28
 
 **2 blog posts added:**
