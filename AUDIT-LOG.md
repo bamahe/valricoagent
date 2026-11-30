@@ -1,5 +1,15 @@
 # SEO Audit Log
 
+## 2026-11-30
+
+**2 blog posts added:**
+
+1. `hillsborough-county-short-term-rental-ordinance-2027-valrico-investor-guide` - New ~1,750-word investor guide covering Hillsborough County's September 2026 STR ordinance effective January 1, 2027. Covers: mandatory $200 annual registration per unit for all unincorporated Hillsborough County STRs (including Valrico); 24-hour local contact representative requirement; complaint-triggered code enforcement inspections and no-show fee; full compliance stack (county registration + Florida DBPR vacation rental license + county business tax receipt + 13.5% combined tourist development/sales tax); Valrico STR market size (31 active listings per Rabbu, 137% YoY growth, ~$186 ADR, 57/100 ROI score); gross STR revenue model (~$44,100/yr at 65% occupancy) vs operating costs and NOI (~$26K-$28K); HOA prohibition issue in Bloomingdale/Buckhorn (most critical point for buyers); 5-step due diligence checklist for STR buyers; what existing operators must do before January 1, 2027. Featured image: furnished-rental-wanted.png (from Google Drive marketing folder, already in repo). External links to Hillsborough County BOCC meeting recap, WUSF ordinance article, Bay News 9 coverage, Dunivan Law STR guide. Internal links to rental market investment guide, 1031 exchange guide, December market update, insurance costs guide. 5 FAQs. Pillar: market. CTA: market-report. Publish date: 2026-11-30T10:00. **Seed route at /api/seed-nov30-str-ordinance-2027 - call once on production to insert into Supabase.**
+
+2. `tampa-bay-economy-job-market-valrico-housing-demand-2027` - New ~1,900-word economic foundation analysis covering Tampa Bay job market drivers and their impact on Valrico housing demand heading into 2027. Covers: Tampa Bay MSA post-boom rebalancing (job growth slowed to 0.1% YoY by mid-2026; unemployment 4.8-4.9%); MacDill AFB non-cyclical demand (15,000 military/civilian workers, CENTCOM/SOCOM, PCS orders, VA loan buyers in Valrico); healthcare sector stability (BayCare, AdventHealth, HCA, Moffitt, USF Health - hiring through the rate cycle); logistics/distribution and SR-60/I-4 corridor industrial absorption (~2M sqft YTD east Hillsborough); professional services and in-migration (UCF forecast: 2.1% annual growth through 2029; no state income tax attracting high-income households); 33596 Newsome zone premium durability explanation; implications for 2027 buyers (job stability by sector, in-migration demand floors, rate sensitivity); implications for 2027 sellers (correctly priced homes still moving in 3-4 weeks; $450K-$600K tier most affected by corporate relocation slowdown). Featured image: investing-valrico-fl-real-estate.jpg. External links to PNC Tampa regional economics, UCF Florida Metro Forecast, BLS Tampa MSA data. Internal links to recession risk report, December market update, 2027 outlook, VA loan guide. 5 FAQs. Pillar: market. CTA: market-report. Publish date: 2026-11-30T12:00. **Seed route at /api/seed-nov30-tampa-bay-economy-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-11-29
 
 **1 blog post added:**
