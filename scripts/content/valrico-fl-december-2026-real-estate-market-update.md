@@ -92,7 +92,7 @@ The 2027 Valrico market outlook hinges primarily on three variables: mortgage ra
 
 **Rate trajectory:** Most credible forecasters project 30-year rates in the 6.75% to 7.00% range for Q1-Q2 2027, with modest easing into the 6.50% range possible by mid-2027 if inflation continues tracking downward. No scenario currently visible in the data produces a return to the 5% range before 2028 at the earliest. Buyers waiting for dramatically lower rates in 2027 are likely to be disappointed.
 
-**Amendment 3 impact:** The expanded homestead exemption takes effect January 1, 2027 for anyone who establishes homestead by March 1, 2027. The 33594 market will see annual tax savings of approximately $950 to $1,050 per homeowner. The 33596 market, with higher assessed values, will see approximately $1,050 to $1,150 in annual savings. This modestly improves affordability and may bring some fence-sitting sellers into the market in Q1 2027 who want to sell before the spring listing surge.
+**Amendment 3 impact:** The expanded homestead exemption takes effect January 1, 2027 for anyone who establishes homestead by March 1, 2027. The 33594 market will see annual tax savings of approximately $950 to $1,050 per homeowner. The 33596 market, with higher assessed values, will see approximately $1,050 to $1,150 in annual savings. This modestly improves affordability and may bring some fence-sitting sellers into the market in Q1 2027 who want to sell before the spring listing surge. For full details on how Amendment 3 affects Valrico homeowners, see our [Florida Amendment 3 Valrico tax savings guide](https://valricoagent.com/blog/florida-amendment-3-passed-november-2026-valrico-tax-savings/).
 
 **Employment and demographic demand:** Hillsborough County population growth continues despite elevated mortgage rates. The underlying demand for housing in the Newsome High School zone, in Bloomingdale's established walkable neighborhood character, and in east Hillsborough County's proximity to both Tampa employment and I-4 corridor jobs remains durable. Valrico does not have the speculative investor or short-term rental overlay that makes other Florida markets more volatile.
 
@@ -100,7 +100,7 @@ The most likely 2027 scenario for Valrico: a stable market with modest appreciat
 
 ## Working With a Valrico Real Estate Expert
 
-The December 2026 Valrico market rewards preparation and local knowledge. Barrett Henry specializes in the 33594 and 33596 ZIP codes and has been representing buyers and sellers in Bloomingdale, Buckhorn, River Hills, Diamond Hill, and Buckhorn Preserve for over 23 years.
+The December 2026 Valrico market rewards preparation and local knowledge. Barrett Henry specializes in the 33594 and 33596 ZIP codes and has been representing buyers and sellers in Bloomingdale, Buckhorn, River Hills, Diamond Hill, and Buckhorn Preserve for over 23 years. For a complete breakdown of what homes are selling for in each Valrico neighborhood right now, see our [Valrico neighborhood price guide for Q4 2026](https://valricoagent.com/blog/valrico-fl-home-prices-by-neighborhood-q4-2026/). Buyers with a year-end close in mind should also review the [Valrico year-end buyer action plan](https://valricoagent.com/blog/valrico-fl-year-end-buyer-action-plan-close-before-december-31-2026/).
 
 For current comparable sales data, neighborhood-specific inventory analysis, or to discuss strategy for a December close or early 2027 timeline, reach out directly. This market rewards buyers who are ready to move and sellers who have a realistic plan from day one.
 
