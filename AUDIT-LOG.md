@@ -1,5 +1,41 @@
 # SEO Audit Log
 
+## 2026-12-04
+
+**2 blog posts added:**
+
+1. `hillsborough-county-foreclosure-activity-december-2026-valrico-investor-guide` - New ~1,700-word foreclosure activity guide for Valrico buyers and investors. Covers: Florida H1 2026 foreclosure totals (27,494 filings, up 33% YoY per ATTOM), Hillsborough County monthly trend (226 Jul 2026 to 321 Nov 2026), why this is not 2008 (homeowner equity $180K-$220K average, serious delinquency at 1.43% vs 10-12% in 2010-2012, tight 2010s lending standards), rate-lock effect limiting distressed supply, what to watch in 2027 (FHA delinquency leading indicator, shadow inventory, judicial foreclosure pipeline), investor framework for evaluating distressed properties, homeowner options (loan modifications, forbearance, short sale vs foreclosure impact on credit). Featured image: homeowner-reviewing-documents-florida.png. External links to ATTOM foreclosure data, Shimberg Center delinquency research, Freddie Mac PMMS. Internal links to recession risk report, Hillsborough year-end, December market update. 5 FAQs. Pillar: market. CTA: market-report. Publish date: 2026-12-04T10:00. **Seed route at /api/seed-dec04-foreclosure-december-2026 - call once on production to insert into Supabase.**
+
+2. `valrico-fl-year-end-2026-luxury-high-dollar-home-sales-q4-report` - New ~1,700-word year-end luxury and high-dollar home sales report for Valrico FL. Covers: Tampa Bay luxury market performance (15.6% YoY gain May 2026, $1.64M median July 2026 per Redfin), Buckhorn upper tier ($445K-$475K, $200-$230/sqft, 28-55 DOM), Buckhorn Preserve ($445K-$470K, conservation-backing premium), Diamond Hill ($495K-$535K, 35-70 DOM), River Hills ($530K-$1.2M+ full range, 42-180 DOM), Newsome HS school zone premium ($20K-$35K), price-per-sqft comparison table across neighborhoods, seller concessions landscape (closing cost credits $4K-$12K, rate buydowns available), year-end seasonal buyer urgency pattern, January relaunch timing strategy. Featured image: valrico-fl-luxury-estates.jpg. External links to Redfin Tampa Bay luxury data, Freddie Mac PMMS, Florida Realtors research. Internal links to Q4 high-dollar October report, neighborhood pricing guide, December market update. 5 FAQs. Pillar: market. CTA: valuation. Publish date: 2026-12-04T14:00. **Seed route at /api/seed-dec04-luxury-year-end-2026 - call once on production to insert into Supabase.**
+
+---
+
+## 2026-12-03
+
+**2 blog posts added:**
+
+1. `florida-home-insurance-recovery-2026-what-valrico-buyers-need-to-know` - New ~1,700-word guide covering Florida home insurance market recovery and what it means for Valrico buyers. Covers stabilizing premiums in 2026, Hillsborough County specific rates, what buyers should ask about, and how to budget for insurance costs in Q4 2026. Featured image: tampa-bay-insurance-premiums-finally-stabilizing.jpg. Pillar: buyer. CTA: buyer. Publish date: 2026-12-03T09:00. **Seed route at /api/seed-dec03-insurance-recovery-2026 - call once on production to insert into Supabase.**
+
+2. `hillsborough-county-home-sales-down-17-percent-prices-holding-december-2026` - New ~2,000-word market analysis covering the disconnect between declining sales volume (down 17% YoY) and prices holding in Hillsborough County. Covers what this dynamic means for Valrico buyers and sellers in December 2026. Featured image: rates-hit-7-percent-tampa-bay-market-reality-check.jpg. Pillar: market. CTA: general (falls through to consultation). Publish date: 2026-12-03T10:30. **Seed route at /api/seed-dec03-sales-volume-vs-prices - call once on production to insert into Supabase.**
+
+---
+
+## 2026-12-01 to 2026-12-02
+
+**5 blog posts added:**
+
+1. `valrico-fl-december-2026-real-estate-market-update` - December 2026 market update for Valrico FL covering current inventory, pricing trends, days on market, and buyer/seller conditions. Featured image: rates-hit-7-percent-tampa-bay-market-reality-check.jpg. Pillar: market. CTA: market-report. Publish date: 2026-11-30T10:00. **Seed route at /api/seed-dec01-december-market-update.**
+
+2. `hillsborough-county-fl-real-estate-year-end-2026` - Full year-end 2026 market report for Hillsborough County covering price trends, volume, inventory, and 2027 outlook. Featured image: bloomingdale-brick-home-valrico.jpg. Pillar: market. CTA: market-report. Publish date: 2026-11-29T10:00. **Seed route at /api/seed-dec01-hillsborough-year-end-2026.**
+
+3. `valrico-fl-home-prices-by-neighborhood-q4-2026` - Q4 2026 neighborhood-by-neighborhood price breakdown for Valrico FL covering all major subdivisions. Featured image: bloomingdale-street-sign-valrico.jpg. Pillar: market. CTA: buyer. Publish date: 2026-11-30T12:00. **Seed route at /api/seed-dec01-neighborhood-prices-q4.**
+
+4. `dover-fl-vs-valrico-fl-real-estate-comparison-december-2026` - Side-by-side comparison of Dover FL and Valrico FL real estate markets for East Hillsborough buyers. Featured image: dover-fl-market-trends.jpg. Pillar: buyer. CTA: buyer. Publish date: 2026-12-01T10:00. **Seed route at /api/seed-dec02-dover-vs-valrico.**
+
+5. `valrico-fl-homes-under-310k-entry-level-buyer-guide-december-2026` - Entry-level buyer guide covering what $250K to $310K gets you in Valrico FL in December 2026. Featured image: bloomingdale-brick-ranch-tropical-landscaping-valrico.jpg. Pillar: buyer. CTA: buyer. Publish date: 2026-12-01T10:00. **Seed route at /api/seed-dec02-entry-level-310k.**
+
+---
+
 ## 2026-11-30
 
 **2 blog posts added:**
