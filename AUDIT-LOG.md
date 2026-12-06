@@ -1,5 +1,15 @@
 # SEO Audit Log
 
+## 2026-12-05
+
+**2 blog posts added:**
+
+1. `valrico-fl-vs-parrish-fl-real-estate-comparison-2027` - New ~2,200-word side-by-side market comparison for buyers deciding between Valrico and Parrish FL heading into 2027. Covers: Valrico 33594 median ~$378,907 and 33596 median ~$468,996 vs Parrish ZHVI ~$413,854 and closed median ~$375,000; property taxes with CDD fee analysis (Manatee County millage ~13.31 mills but Parrish CDDs add $1,500-$3,000/yr, potentially making Valrico cheaper overall); school zones (Newsome HS A+ in 33596 vs Parrish schools still building out infrastructure); commute times (Valrico 25-40 min to Tampa vs Parrish 45-65+ min); North River Ranch new construction ($522K average, $226/sqft); what $400K buys in each market; lifestyle character comparison; who-should-choose framework for each market. Featured image: parrish-fl-real-estate-market-2026.jpg. External links to Zillow Parrish data, Redfin Valrico data, Business Observer FL (North River Ranch Del Webb and amenity campus), Manatee County PAO, Homes.com community data. Internal links to /contact, /schedule-showing. 4 FAQs. Pillar: comparison. CTA: buyer. Publish date: 2026-12-05T10:00. **Seed route at /api/seed-dec05-valrico-vs-parrish-2027 - call once on production to insert into Supabase.**
+
+2. `selling-inherited-home-valrico-fl-estate-sale-guide` - New ~2,565-word complete guide for heirs selling an inherited property in Valrico FL. Covers: establishing legal authority (executor vs intestate vs joint tenancy with survivorship vs Lady Bird Deed - difference between listing in 2 weeks vs waiting 9 months); Florida probate process detail (formal administration 6-12 months for estates >$75K non-exempt assets; summary administration 1-3 months; can list during probate with court-granted authority; homestead complications; FL Stat 733.6171 attorney fee schedule ~$12,750 on $425K estate); federal stepped-up basis tax rule with worked example ($180K basis stepped to $425K, zero capital gains if sold at date-of-death value); no Florida state capital gains tax; property condition assessment (roof age as #1 factor, vacant dwelling insurance after 60 days, disclosure obligations even on as-is sales); pricing by ZIP code (33594 ~$378,907; 33596 ~$468,996; Newsome zone premium); multi-heir management (all must sign, document communications, distribution after debts); full cost breakdown table (listing agent 2.5-3%, buyer's agent 2.5-3%, title/closing $2K-$3.5K, transfer doc stamps 0.70%, carrying costs $500-$1,200/mo, probate fees 2-3%); net proceeds calculation ($420K sale nets ~$360K-$380K to heirs). Featured image: bloomingdale-brick-home-palm-landscaping-valrico.jpg. External links to FL Statute 733.6171, HomeLight inherited home guide, ListWithClever FL guide, Redfin Valrico data, Hillsborough County PAO, IRS Pub 544. Internal links to /contact, /valrico-fl-home-values. 5 FAQs. Pillar: seller. CTA: seller. Publish date: 2026-12-05T12:00. **Seed route at /api/seed-dec05-inherited-home-sale-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-04
 
 **2 blog posts added:**
