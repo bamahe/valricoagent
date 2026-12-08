@@ -1,5 +1,15 @@
 # SEO Audit Log
 
+## 2026-12-08
+
+**2 blog posts added:**
+
+1. `northwood-estates-westbay-valrico-fl-luxury-community-guide` - New ~2,069-word community guide for Northwood Estates, a 35-homesite luxury WestBay community in Valrico 33596. Covers: WestBay construction quality (block first floor, energy efficiency, 70-foot lots), floor plans (Key Largo, Key Largo I, Madeira III 4,218 sqft 5BR/4BA, Verona), pricing ($649,900-$899,000 range, avg asking $694,950, avg sale $683,000, ~98.3% sale-to-list), HOA $500-$525/month NO CDD fee, school zones (Nelson Elementary, Mulrennan Middle, Durant High), comparison to Valri Forest and River Hills, Dec 2026 buyer strategy. Featured image: northwood-estates-valrico-westbay.jpg. External links to Homes by WestBay, Hillsborough County schools locator, Hillsborough County Property Appraiser. Internal links to valrico-fl-luxury-homes, homes-for-sale-33596, valrico-new-construction-homes, valrico-school-zones. 5 FAQs. Pillar: buyer. CTA: buyer. Publish date: 2026-12-07T10:00. Seeded to production 2026-12-08.
+
+2. `valrico-fl-mortgage-rates-december-2026-fed-decision-2027-outlook` - New ~2,587-word December 2026 mortgage rate update covering Fed FOMC meeting Dec 8-9, current rates (7.21% national entering December per Norada, 7.41% FL average per Curinos), rate table by loan type (conventional 6.875-7.375%, FHA 6.5-7.0%, VA 6.25-6.75%, 15yr 6.375-6.875%, 7/1 ARM 6.5-6.875%), Tampa Bay buyer market context (86% more sellers than buyers per Redfin, 37% price reductions, 97% sale-to-list), 2027 rate outlook (base case 6.75-7.50%, optimistic 6.25-6.75% if inflation cools, pessimistic 7.5-8.0%), rate buydown strategies (2-1 buydown with seller concessions, permanent points break-even ~58 months), ARM analysis, seller pricing strategy, refinance opportunity thesis. Featured image: rates-hit-6-75-percent-fall-2026-valrico-mortgage-guide.jpg. External links to Freddie Mac PMMS, Florida Realtors market reports, Norada rate forecasts. Internal links to Nov 2026 rate update, buy-or-rent-2027, dec 2026 market update, down payment assistance. 5 FAQs. Pillar: buyer. CTA: buyer. Publish date: 2026-12-07T12:00. Seeded to production 2026-12-08.
+
+---
+
 ## 2026-12-05
 
 **2 blog posts added:**
