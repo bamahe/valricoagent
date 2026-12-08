@@ -9,7 +9,7 @@ const SLUG = 'northwood-estates-westbay-valrico-fl-luxury-community-guide';
 const META = {
   title: 'Northwood Estates Valrico FL: WestBay Luxury Community Guide 2026',
   excerpt: 'Northwood Estates is a 35-home luxury community in Valrico 33596 built by Homes by WestBay. Homes range from $649,900 to $899,000 on 70-foot lots with no CDD. This guide covers floor plans, HOA, school zones, resale data, and what distinguishes WestBay construction from mass-market builders.',
-  pillar: 'neighborhood',
+  pillar: 'buyer',
   tags: ['Northwood Estates', 'Valrico FL', 'WestBay', 'New Construction', 'Luxury Homes', '33596', 'Hillsborough County', 'Community Guide'],
   meta_title: 'Northwood Estates Valrico FL: WestBay Luxury Community Guide | ValricoAgent.com',
   meta_description: 'Northwood Estates in Valrico FL: 35 luxury WestBay homes priced $649K-$899K on 70-foot lots. No CDD. Nelson/Mulrennan/Durant schools. Floor plans, HOA, resale data, and expert buying guide from REMAX Collective.',
