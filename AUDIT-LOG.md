@@ -1,5 +1,15 @@
 # SEO Audit Log
 
+## 2026-12-10
+
+**2 blog posts added:**
+
+1. `buckhorn-run-valrico-fl-neighborhood-guide-2026` - New ~1,850-word neighborhood buyer guide for Buckhorn Run, a small custom-home community of approximately 36 homes in Valrico FL 33596. Covers: community character (custom homes, no CDD, low annual HOA $290-$395/year, late 1990s-early 2000s construction); pricing data (range $450K-$650K, one verified 2026 sale at $630K, context vs. 33596 median $435K-$470K, implied PSF $160-$235); no CDD financial analysis and comparison to master-planned CDD communities; Newsome High School zone and $80K-$90K 33594 price premium; home inspection priorities for 1990s-2000s construction (roof, HVAC, plumbing, foundation); Zone X flood designation; December 2026 buyer strategy (elevated inventory, concession availability, monthly cost at 7.0% rate); comparison to Buckhorn Preserve, River Hills, and Copper Ridge; ideal buyer profile. 5 FAQs. Featured image: /images/neighborhoods/buckhorn-run-valrico-fl-entrance-sign.jpg (existing in repo). External links to Redfin 33596, Hillsborough County Property Appraiser, FEMA Flood Map Service Center. Internal links to 33596 homes-for-sale, valrico-school-zones, Buckhorn Preserve neighborhood page, River Hills neighborhood guide, Copper Ridge blog post. Pillar: buyer. CTA: buyer. Publish date: 2026-12-10T14:00:00.000Z. **Seed route at /api/seed-dec10-buckhorn-run - call once on production to insert into Supabase.**
+
+2. `meadowgrove-valrico-fl-neighborhood-guide-2026` - New ~1,750-word neighborhood buyer guide for Meadowgrove, a Mattamy Homes-built community of approximately 122 homes in Valrico FL 33594. Covers: Mattamy Homes builder background (consistent floor plans, energy-efficient construction, structural warranty); market data (median $485K over 12 months through Sept 2026 per Stellar MLS, 7 closed sales, one closing near $525K, active listings $459K-$500K, turnover rate ~5.7%); pricing context vs. 33594 ZIP median ($370K-$405K); HOA fees ($80-$89/month per MLS disclosures); CDD status unconfirmed (buyers should verify); Bloomingdale High School zone; home inspection priorities (roof age, HVAC, structural integrity, window seals); December 2026 buyer strategy (rate buydown opportunities, monthly cost at $485K and 7.0% rate = ~$3,516-$3,716/month total); comparison to Copper Ridge, Southern Oaks Grove, and 33596 alternatives. 5 FAQs. Featured image: /images/neighborhoods/meadowgrove-valrico-fl-entrance.jpg (existing in repo). External links to Redfin 33594, Hillsborough County Property Appraiser, FEMA Flood Map Service Center, Hillsborough County schools locator. Internal links to 33594 homes-for-sale, valrico-school-zones, Copper Ridge blog post, Southern Oaks Grove blog post, home inspection guide. Pillar: buyer. CTA: buyer. Publish date: 2026-12-10T16:00:00.000Z. **Seed route at /api/seed-dec10-meadowgrove - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-09
 
 **2 blog posts added:**
