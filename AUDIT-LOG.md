@@ -1,5 +1,15 @@
 # SEO Audit Log
 
+## 2026-12-14
+
+**2 blog posts added:**
+
+1. `buckhorn-preserve-valrico-fl-neighborhood-guide-2026` - New ~1,900-word neighborhood buyer guide for Buckhorn Preserve, Valrico FL 33596. Covers: community character (~419 homes, built 2002-2005, single HOA section under Dowgal Community Association Services at ~$30/month/$360/year, no CDD fee); pricing data (median ~$390K-$400K, range $340K-$470K, $190-$225/sqft, verified May 2026 sale at $390,531); Durant High School zone (NOT Newsome), Mulrennan MS, Nelson Elementary; Redfin describes market as "very competitive" with ~27 day DOM; no CDD financial analysis; conservation-backing lot premium; ideal buyer profile vs Buckhorn Run, River Hills, and 33594 alternatives. 5 FAQs including school zone clarification (Durant HS, not Newsome). Featured image: /images/neighborhoods/buckhorn-preserve-valrico-fl-entrance-sign.jpg (existing in repo). External links to Redfin 33596, Hillsborough County Property Appraiser, FEMA Flood Map Service Center, HCPS attendance locator. Internal links to homes-for-sale-33596, valrico-school-zones, buckhorn-run guide, river-hills guide, home-inspection-guide. Pillar: buyer. CTA: buyer. Publish date: 2026-12-13T10:00:00.000Z. **Seed route at /api/seed-dec14-buckhorn-preserve - call once on production to insert into Supabase.**
+
+2. `canterbury-club-valrico-fl-neighborhood-guide-2026` - New ~2,000-word luxury neighborhood guide for Canterbury Club (also known as Canterbury Oaks), Valrico FL 33596. Covers: community character (~69 homes, built 1996-2001, avg ~3,627 sqft, 4+ bed/4+ bath, 1/3-acre lots, grandfather oak-lined streets, prices $612K-$925K, typical $715K-$735K); annual POA ~$288/year with separate optional club membership, no CDD; $30M club transformation planned 2026-2028; verified May 2026 sale at $701,100 at 5104 Sylvan Oaks Drive; school zone is split Newsome HS/Bloomingdale HS depending on specific parcel address (verify via HCPS). 5 FAQs including school zone (mixed Newsome/Bloomingdale, verify address), HOA structure, $30M transformation, comparison to River Hills. Featured image: /images/neighborhoods/canterbury-club-valrico-fl-entrance-sign.jpg (existing in repo, described as gated entrance with brick walls and iron gate). External links to Redfin Canterbury Oaks, Hillsborough County Property Appraiser, HCPS attendance locator. Internal links to valrico-luxury-homes, valrico-school-zones, river-hills guide, northwood-estates-westbay guide, home-inspection-guide. Pillar: buyer. CTA: buyer. Publish date: 2026-12-13T14:00:00.000Z. **Seed route at /api/seed-dec14-canterbury-club - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-12
 
 **2 blog posts added:**
