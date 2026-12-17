@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-17
+
+**1 blog post added:**
+
+1. `valrico-fl-price-per-square-foot-q4-2026-final-numbers-2027-forecast` - New ~2,494-word market analysis covering price per square foot for Valrico FL in Q4 2026 with a 3-scenario 2027 forecast. Covers: 33594 PSF range ($188-$208), 33596 PSF range ($210-$232), community-level breakdown (Copper Ridge $175-$195, Diamond Hill $195-$215, Buckhorn Preserve $190-$225, Buckhorn Run $180-$235, River Hills $200-$280+, Canterbury Club $168-$255, Northwood Estates WestBay $280-$340); 2026 market drivers (rate-lock supply constraint, insurance cost pressure, Newsome zone premium resilience); 2027 forecast: base case flat to +1-3% (60% probability), downside flat to -1-2% (25% probability), upside +3-5% (15% probability). SEO target: "Valrico FL price per square foot 2026 2027". Pillar: market. CTA: valuation. Featured image: /images/bloomingdale-brick-home-valrico.jpg (existing repo image). External links to Redfin, Move With Momentum, Florida Realtors, Zillow Florida forecast, Aserta Loans Tampa Bay outlook, ATTOM. Internal links to September 2026 PSF guide, December 2026 market update, 2027 forecast post, 33594 vs 33596 comparison, Diamond Hill guide. Publish date: 2026-12-16T10:00:00.000Z. **Seed route at /api/seed-dec17-psf-q4-2027-forecast - call once on production at https://valricoagent.com/api/seed-dec17-psf-q4-2027-forecast to insert into Supabase.**
+
+---
+
 ## 2026-12-14
 
 **2 blog posts added:**
