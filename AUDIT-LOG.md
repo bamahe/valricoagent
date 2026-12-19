@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-19
+
+**1 blog post added:**
+
+1. `bartow-fl-vs-valrico-fl-real-estate-comparison-december-2026` - New ~1,700-word neighboring-community comparison (Bartow, Polk County seat, vs Valrico). Data: Zillow Bartow median ~$289,650 (Sep 2026), Houzeo median ~$324,471 (+4.25% YoY), ~80 days on market, 117 sales in July 2026 (-26% YoY), ~120 active listings (FastExpert Nov 2026); Valrico figures reused from existing site posts. Source disagreement is disclosed in the post. Topic checked against all 200+ existing seed slugs; no Bartow post existed. Featured image: none. No Bartow photo exists in the repo or the Google Drive marketing folder, and the only matching image (Polk County Courthouse) lives on flforeclosurehelp.com, which this session could not reach. Add a Bartow image later if one is supplied. Pillar: comparison. CTA: buyer. Publish date: 2026-12-18T10:00:00.000Z. Mulberry was researched but skipped (too few sales for reliable data). **Seed route at /api/seed-dec19-bartow-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-17
 
 **1 blog post added:**
