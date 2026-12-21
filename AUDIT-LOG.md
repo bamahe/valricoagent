@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-21
+
+**1 blog post added:**
+
+1. `dade-city-fl-vs-valrico-fl-real-estate-comparison-december-2026` - New ~2,100-word neighboring-community comparison (Dade City, Pasco County seat, vs Valrico). Data: Move With Momentum median ~$353,820 (-3.8% YoY, ~51 days to contract, ~150 listings, Oct 2026), MyBrokerOne median ~$334,990 (~82 days, Jun 2026), Zillow typical value ~$340,006 (-1.8% YoY, Jun 2026), ZIP 33593 median ~$372,167; source disagreement disclosed. Valrico figures reused from existing site posts. Citizens 8.7% average rate cut cited from Insurance Business. Topic checked against all 207 existing seed slugs; no Dade City post existed. Featured image: none. The Drive marketing folder's Dade City and Mulberry images are generic stock photos (New England house, San Francisco row houses, an unlabeled street sign) that do not match the topic, so none was used. Add a real Dade City photo later if one is supplied. Mulberry was researched again but skipped (sources conflict: $285K to $338K medians, unreliable sales counts). Pillar: comparison. CTA: buyer. Publish date: 2026-12-20T10:00:00.000Z. **Seed route at /api/seed-dec21-dade-city-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-19
 
 **1 blog post added:**
