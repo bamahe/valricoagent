@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-22
+
+**1 blog post added:**
+
+1. `brooksville-fl-vs-valrico-fl-real-estate-comparison-december-2026` - New ~2,200-word neighboring-community comparison (Brooksville, Hernando County seat, vs Valrico). Data: Zillow typical value ~$311,207 (-2.6% YoY, ~47 days to pending, ~295 listings, Jun 2026), Hernando County Association of Realtors March 2026 county median $315,000 (vs $334,990 a year earlier, 4.2 months supply), Houzeo March 2026 median ~$387,000 (133 days, 5.1 months supply), Redfin Nov 2025 outlier noted as 8-sale sample. Source disagreement disclosed. Valrico figures reused from existing site posts. Topic checked against all 210+ existing seed slugs; no Brooksville post existed. Featured image: none. The Drive marketing folder's Brooksville subfolder only holds individual subdivision images (Hammock Estates, Southern Hills, Sherman Oaks, Waterford, Benton Hills), which do not match a city-level comparison. Pillar: comparison. CTA: buyer. Publish date: 2026-12-21T10:00:00.000Z. **Seed route at /api/seed-dec22-brooksville-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-21
 
 **1 blog post added:**
