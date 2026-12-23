@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-23
+
+**1 blog post added:**
+
+1. `haines-city-fl-vs-valrico-fl-real-estate-comparison-december-2026` - New ~2,100-word neighboring-community comparison (Haines City, Polk County, vs Valrico). Data: Opendoor June 2026 (median ~$305,000, -1.6% YoY, 104 days, ~7.1 months supply, ZIP 33844 $301,000), Houzeo Nov 2026 (median $318,374, -2%, 112 days, ~497 listings), Redfin via City-Stats Jan 2026 (~$328,870, 77 days), Bankrate Jan 2025 as older baseline. Source disagreement disclosed. Valrico figures reused from existing site posts. Davenport was researched too but sources conflict widely ($326K to $383K) and part of it is in Osceola County, so it was skipped. Topic checked against all 213 existing seed routes; no Haines City post existed (only the Polk County overview). Featured image: none. The Drive marketing folder's Haines City subfolder only holds Crosswinds and Groves at Grenelefe subdivision photos, which do not match a city-level comparison. Pillar: comparison. CTA: buyer. Publish date: 2026-12-22T10:00:00.000Z. **Seed route at /api/seed-dec23-haines-city-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-22
 
 **1 blog post added:**
