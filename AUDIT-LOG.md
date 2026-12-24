@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-24
+
+**1 blog post added:**
+
+1. `tampa-fl-vs-valrico-fl-real-estate-comparison-december-2026` - New ~2,500-word neighboring-community comparison (city of Tampa vs Valrico). Data: Barrett's Stellar MLS Tampa Market Snapshot pulled 10/20/2026 (Drive marketing folder; Oct 1 to 20 median $457,500, $276/sq ft, 34.5 days, 97.7% of list, 238 sales vs 337), Florida Realtors statewide October 2026 (19,049 sales, median $420,000, 4.6 months), Hillsborough October 2026 via local reporting of Florida Realtors ($425,500, 4.2 months, 43 days; one conflicting figure disclosed), consumer-site Tampa figure ($369,000) disclosed as a source disagreement. Valrico figures reused from existing site posts. Mulberry was researched too but sources conflict widely ($283K to $338K) so it was skipped. Topic checked against all existing seed routes; no Tampa city post existed. Featured image: none (Drive Tampa files are GBP marketing graphics and one listing folder, not a match). Pillar: comparison. CTA: buyer. Publish date: 2026-12-23T10:00:00.000Z. **Seed route at /api/seed-dec24-tampa-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-23
 
 **1 blog post added:**
