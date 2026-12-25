@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-25
+
+**1 blog post added:**
+
+1. `oldsmar-fl-vs-valrico-fl-real-estate-comparison-december-2026` - New ~2,600-word neighboring-community comparison (Oldsmar, Pinellas County, vs Valrico). Data: Zillow through Sept 2026 (typical value $357,907, -2.2% YoY, median sale $379,917, ~50 days to pending), Momentum Realty MLS based Oct 2026 (12 month median $399,000, ~$239/sq ft, 4.9 months supply, 55 days, 328 closings) and a second Momentum figure ($364,750, -3.4%, ~61 days), Horizon Palm Realty Oct 2026 ($379,000, ~$242/sq ft), Redfin ZIP 34677 ($385,000, $231/sq ft), FastExpert Nov 2026 (71 days, 128 listings), Pinellas STAR July 2026 county median $469,000 (3.5 months) and Oct 2025 $450,000, Florida Realtors statewide Oct 2026 ($420,000, 4.6 months). Source disagreement disclosed, outliers ($435,000 median, $468,551 average) explained. Direct page fetches were blocked by the network policy, so figures come from search result summaries only. Valrico figures reused from existing site posts. Topic checked against all existing seed routes; no Oldsmar post existed. Featured image: none (no matching Oldsmar photo in repo; Drive marketing folder not searched, no Oldsmar match expected). Pillar: comparison. CTA: buyer. Publish date: 2026-12-24T10:00:00.000Z. **Seed route at /api/seed-dec25-oldsmar-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-24
 
 **1 blog post added:**
