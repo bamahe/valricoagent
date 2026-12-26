@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-26
+
+**1 blog post added:**
+
+1. `palmetto-fl-vs-valrico-fl-real-estate-comparison-december-2026` - New ~2,400-word neighboring-community comparison (Palmetto, Manatee County, vs Valrico). Data: Redfin Nov 2026 (median ~$315,000, -18%, ~130 days), Houzeo Nov 2026 (~$319,000, 126 days, 2.3 months supply), Zillow through Aug 2026 (typical value ~$350,285, -3.4%, 51 days to pending), Momentum Realty (~$386,000, 47 days), Manatee County RASM via Sarasota Magazine (Oct 2026 $499,000, 4.1 months), Florida Realtors statewide Oct 2026 ($420,000, 4.6 months), Momentum insurance estimate (~$2,170/yr). Source disagreement disclosed; the Redfin -18% flagged as likely small sample. Direct page fetches were blocked by the network policy, so figures come from search result summaries. Valrico figures reused from existing posts. Topic checked against all existing seed routes; no Palmetto post existed. Featured image: none (Drive marketing folder not searched, no Palmetto match expected). Pillar: comparison. CTA: buyer. Publish date: 2026-12-25T10:00:00.000Z. **Seed route at /api/seed-dec26-palmetto-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-25
 
 **1 blog post added:**
