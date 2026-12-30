@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-30
+
+**1 blog post added:**
+
+1. `clermont-fl-vs-valrico-fl-real-estate-comparison-december-2026` - New ~2,000-word neighboring-community comparison (Clermont, Lake County, vs Valrico). Data: Zillow Aug 2026 ($428,604, -2.3% YoY, ~39 days to pending, ~699 for sale), Zillow ZIP 34713 June 2026, Redfin June 2025, Rocket Apr 2025, Bankrate Jan 2025, ATTOM Feb 2025 (older snapshots labeled as such), Census 2020 population 43,021, Florida Realtors statewide Nov 2026. Source disagreement disclosed. Valrico figures reused from existing posts. Topic checked against all existing seed routes; no Clermont post existed. Featured image: none (Drive marketing folder searched for Clermont, no matching photo; none used from other neighborhoods). Pillar: comparison. CTA: buyer. Publish date: 2026-12-29T10:00:00.000Z. **Seed route at /api/seed-dec30-clermont-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-29
 
 **1 blog post added:**
