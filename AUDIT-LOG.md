@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2026-12-31
+
+**1 blog post added:**
+
+1. `mulberry-fl-vs-valrico-fl-real-estate-comparison-december-2026` - New ~1,950-word neighboring-community comparison (Mulberry, Polk County, vs Valrico). Data: Momentum Realty Oct 2026 ($338,000, -4.3%, ~44 days), Zillow through Sept 2026 ($283,634, -1.2%), MyBrokerOne June 2026 ZIP 33860 ($292,250, ~80 days), Redfin Nov 2025 (older, small sample, flagged as noise), Redfin listing counts (undated), Wikipedia/2020 Census for history and population, Florida Realtors statewide Nov 2026. Source disagreement disclosed. Valrico figures reused from existing posts. Topic checked against all existing seed routes; no Mulberry post existed. Featured image: none (Drive marketing folder searched for Mulberry; only site build files and an unrelated listing folder found, no matching photo). Pillar: comparison. CTA: buyer. Publish date: 2026-12-30T10:00:00.000Z. **Seed route at /api/seed-dec31-mulberry-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-30
 
 **1 blog post added:**
