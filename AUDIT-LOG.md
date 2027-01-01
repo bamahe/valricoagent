@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2027-01-01
+
+**1 blog post added:**
+
+1. `lakewood-ranch-fl-vs-valrico-fl-real-estate-comparison-january-2027` - New ~2,200-word neighboring-community comparison (Lakewood Ranch, Manatee and Sarasota counties, vs Valrico). Data: Zillow through June 2026 ($587,150, -5.6%, ~44 days to pending), Houzeo July 2026 ($599,000, +1.7%, ~99 days), City-Stats/Redfin Jan 2026 ($592,500, ~4.9 months supply), undated Redfin snapshots (context only), Momentum Oct 2026 (outlier small sample, flagged), RASM Manatee County Oct 2026 ($499,000, +3.7%) via Sarasota Magazine, Census 2020 population 34,877, Florida Realtors statewide Nov 2026. Source disagreement disclosed. Valrico figures reused from existing posts. Topic checked against all existing seed routes; no dedicated Lakewood Ranch post existed. Featured image: The Isles at Lakewood Ranch entrance sign from the Drive marketing folder (Lakewood Ranch folder), copied to /images/lakewood-ranch/. Many data hosts were unreachable by direct fetch, so figures come from search summaries. Pillar: comparison. CTA: buyer. Publish date: 2026-12-31T10:00:00.000Z. **Seed route at /api/seed-jan01-lakewood-ranch-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2026-12-31
 
 **1 blog post added:**
