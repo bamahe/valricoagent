@@ -1,5 +1,13 @@
 # SEO Audit Log
 
+## 2027-01-02
+
+**1 blog post added:**
+
+1. `westchase-fl-vs-valrico-fl-real-estate-comparison-january-2027` - New ~2,100-word neighboring-area comparison (Westchase, northwest Hillsborough County, vs Valrico). Data: Zillow through Aug 2026 ($552,746, -1.0%, ~25 days to pending), Redfin Nov 2025 (~$515K, 57 days vs 29), Houzeo undated ($528,200), City-Stats/Redfin Jan 2026 ($301/sqft, 3.6 months supply), Homes.com ($287/sqft), Momentum July 2026 (outlier $742K, flagged), Momentum Nov 2026 Hillsborough ($419,450), Florida Realtors Oct 2026 ($425,500, supply 4.2), Westchase Community Association (2026 assessment $477, CDD via tax bill, public golf not funded by dues). Topic checked against all existing seed routes; no dedicated Westchase post existed. Zillow and Redfin were unreachable by direct fetch, so figures come from search summaries. **Image caveat:** the Drive marketing folder has several Westchase-named images but all are generic stock photos (autumn New England house, Miami-style waterfront); none is actually Westchase. Used the palm-lined Florida residential street (westchase-fl-cost-of-living.jpg from Drive) with a neutral alt text that does not claim it is Westchase. Swap in a real Westchase photo if one is available. Pillar: comparison. CTA: buyer. Publish date: 2027-01-01T10:00:00.000Z. **Seed route at /api/seed-jan02-westchase-vs-valrico - call once on production to insert into Supabase.**
+
+---
+
 ## 2027-01-01
 
 **1 blog post added:**
